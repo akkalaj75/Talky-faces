@@ -37,4 +37,4 @@ Talky Faces is an independent project and is not affiliated with, endorsed by or
 
 **Data usage disclosures (dashboard Privacy tab):** collects no user data; certify not sold, not used for unrelated purposes, not used for creditworthiness.
 
-**Assets you still need to make:** 1280x800 screenshots (up to 5), 440x280 small promo tile, optional 1400x560 marquee. Icons are already in the package.
+**Assets:** `store/promo/` has a 440x280 promo tile and three 1280x800 promo images (these are illustrations). The store also expects real 1280x800 screenshots of the extension running, so add those yourself. Icons are already in the package.

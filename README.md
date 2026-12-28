@@ -1,5 +1,7 @@
 # Talky Faces
 
+![Talky Faces: give your AI voice chat a face](docs/images/social-preview.png)
+
 A Chrome extension (Manifest V3) that gives AI voice chats an animated talking character. The face moves its
 mouth in time with the voice, blinks, listens, and (for the full-body character) gestures and dances.
 
@@ -11,6 +13,14 @@ mouth in time with the voice, blinks, listens, and (for the full-body character)
 
 > Independent project. Not affiliated with, endorsed by or sponsored by OpenAI, Anthropic or xAI.
 > ChatGPT, Claude and Grok are trademarks of their respective owners.
+
+## The cast
+
+![65+ original characters](docs/images/cast.png)
+
+![How it works](docs/images/how-it-works.png)
+
+_Illustrations of the characters. Real screenshots of the extension are coming._
 
 ## Install from source
 
