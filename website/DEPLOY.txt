@@ -1,0 +1,11 @@
+Free hosting in about 5 minutes (pick one):
+
+NETLIFY (easiest): go to app.netlify.com/drop and drag this whole folder onto the page. You get a public https link.
+
+GITHUB PAGES: create a new public repository, upload index.html and privacy.html, then Settings > Pages > Deploy from branch (main, root). Your link will be https://<your-name>.github.io/<repo>/
+
+Before going live, replace in BOTH files:
+  - your-email@example.com  -> your real support email
+  - CHROME_STORE_URL        -> your Chrome Web Store listing link (after approval)
+
+Use <your-link>/privacy.html as the "Privacy policy URL" in the Chrome Web Store dashboard.

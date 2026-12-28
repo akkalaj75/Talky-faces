@@ -1,0 +1,11 @@
+[
+  {
+    "id": "example",
+    "file": "example.jpg",
+    "name": "Example Name",
+    "tagline": "One short line shown in the picker",
+    "voiceHint": "Try a warm, calm voice",
+    "personality": "You are Example Name: describe how they talk in one or two sentences. Stay in character.",
+    "mouth": { "x": 0.5, "y": 0.72, "w": 0.18 }
+  }
+]

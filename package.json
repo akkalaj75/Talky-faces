@@ -1,0 +1,29 @@
+{
+  "name": "talky-faces",
+  "version": "0.3.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node build.mjs",
+    "watch": "node build.mjs --watch",
+    "typecheck": "node build.mjs && tsc -p . --noEmit",
+    "package": "node package.mjs"
+  },
+  "dependencies": {
+    "@pixiv/three-vrm": "^3.3.0",
+    "three": "^0.169.0"
+  },
+  "devDependencies": {
+    "@types/chrome": "^0.0.280",
+    "@types/three": "^0.169.0",
+    "esbuild": "^0.24.0",
+    "typescript": "^5.6.0",
+    "adm-zip": "^0.5.16"
+  },
+  "description": "Chrome extension that gives AI voice chats (ChatGPT, Claude, Grok) an animated talking character.",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/akkalaj75/talky-faces.git"
+  }
+}
